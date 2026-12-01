@@ -1,1 +1,1 @@
-= Gepardec SSO CI
+moved to https://github.com/Gepardec/gepardec-sso-ci
